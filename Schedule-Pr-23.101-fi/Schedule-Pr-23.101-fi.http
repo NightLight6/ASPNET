@@ -1,0 +1,6 @@
+@Schedule_Pr_23._101_fi_HostAddress = http://localhost:5291
+
+GET {{Schedule_Pr_23._101_fi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

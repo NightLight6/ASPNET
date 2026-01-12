@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Schedule-Pr-23.101-fi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+60e7d752636241287fb15228bc3b3d1cab276131")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b56177083eab766158c701ebbddee794bde7fd30")]
 [assembly: System.Reflection.AssemblyProductAttribute("Schedule-Pr-23.101-fi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Schedule-Pr-23.101-fi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

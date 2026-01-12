@@ -23,5 +23,11 @@ namespace Schedule_Pr_23._101_fi.Controllers
             // Возвращаем результат со статусом 200 OK
             return Ok(result);
         }
+        [HttpGet("groups")]
+        public async Task<ActionResult<List<string>>> GetGroups()
+        {
+            var groups = await _service.GetAllGroupNames();
+            return Ok(groups);
+        }
     }
 }

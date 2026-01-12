@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\XIII\\Desktop\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0421\u0435\u0440\u0432\u0435\u0440\\Schedule-Pr-23.101-fi\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|c:\\users\\xiii\\desktop\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0441\u0435\u0440\u0432\u0435\u0440\\schedule-pr-23.101-fi\\schedule-pr-23.101-fi\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|solutionrelative:schedule-pr-23.101-fi\\controllers\\schedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|c:\\users\\xiii\\desktop\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0441\u0435\u0440\u0432\u0435\u0440\\schedule-pr-23.101-fi\\schedule-pr-23.101-fi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|solutionrelative:schedule-pr-23.101-fi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|c:\\users\\xiii\\desktop\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0441\u0435\u0440\u0432\u0435\u0440\\schedule-pr-23.101-fi\\schedule-pr-23.101-fi\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|solutionrelative:schedule-pr-23.101-fi\\services\\scheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|c:\\users\\xiii\\desktop\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0441\u0435\u0440\u0432\u0435\u0440\\schedule-pr-23.101-fi\\schedule-pr-23.101-fi\\services\\ischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|solutionrelative:schedule-pr-23.101-fi\\services\\ischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|c:\\users\\xiii\\desktop\\\u0443\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0441\u0435\u0440\u0432\u0435\u0440\\schedule-pr-23.101-fi\\schedule-pr-23.101-fi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C8C968CC-2132-4F0E-84D6-4B4F2B61A832}|Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi.csproj|solutionrelative:schedule-pr-23.101-fi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,6 +31,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ScheduleController.cs",
+              "DocumentMoniker": "C:\\Users\\XIII\\Desktop\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0421\u0435\u0440\u0432\u0435\u0440\\Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi\\Controllers\\ScheduleController.cs",
+              "RelativeDocumentMoniker": "Schedule-Pr-23.101-fi\\Controllers\\ScheduleController.cs",
+              "ToolTip": "C:\\Users\\XIII\\Desktop\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0421\u0435\u0440\u0432\u0435\u0440\\Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi\\Controllers\\ScheduleController.cs",
+              "RelativeToolTip": "Schedule-Pr-23.101-fi\\Controllers\\ScheduleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T16:10:09.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ScheduleService.cs",
               "DocumentMoniker": "C:\\Users\\XIII\\Desktop\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0421\u0435\u0440\u0432\u0435\u0440\\Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi\\Services\\ScheduleService.cs",
               "RelativeDocumentMoniker": "Schedule-Pr-23.101-fi\\Services\\ScheduleService.cs",
@@ -34,12 +51,11 @@
               "RelativeToolTip": "Schedule-Pr-23.101-fi\\Services\\ScheduleService.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAqwCMAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T16:06:16.368Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T16:06:16.368Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "IScheduleService.cs",
               "DocumentMoniker": "C:\\Users\\XIII\\Desktop\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0421\u0435\u0440\u0432\u0435\u0440\\Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi\\Services\\IScheduleService.cs",
               "RelativeDocumentMoniker": "Schedule-Pr-23.101-fi\\Services\\IScheduleService.cs",
@@ -47,12 +63,11 @@
               "RelativeToolTip": "Schedule-Pr-23.101-fi\\Services\\IScheduleService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T16:05:44.558Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T16:05:44.558Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\XIII\\Desktop\\\u0423\u0447\u0435\u0431\u043D\u0430\u044F \u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\\u0421\u0435\u0440\u0432\u0435\u0440\\Schedule-Pr-23.101-fi\\Schedule-Pr-23.101-fi\\Program.cs",
               "RelativeDocumentMoniker": "Schedule-Pr-23.101-fi\\Program.cs",
@@ -60,8 +75,7 @@
               "RelativeToolTip": "Schedule-Pr-23.101-fi\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-12T10:22:24.803Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-12T10:22:24.803Z"
             }
           ]
         }

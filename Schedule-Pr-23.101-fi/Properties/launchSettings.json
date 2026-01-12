@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Schedule-Pr-23.101-fi": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:59627;http://localhost:59628"
+    }
+  }
+}

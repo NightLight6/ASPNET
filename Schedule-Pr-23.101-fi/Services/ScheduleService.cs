@@ -23,6 +23,14 @@ namespace Schedule_Pr_23._101_fi.Services
             return BuildScheduleDto(startDate, endDate, schedules);
         }
 
+        public async Task<List<string>> GetAllGroupNames()
+        {
+            return await _db.StudentGroups
+                .OrderBy(g => g.GroupName)
+                .Select(g => g.GroupName)
+                .ToListAsync();
+        }
+
         private static void ValidateDates(DateTime start, DateTime end)
         {
             if (start > end)
